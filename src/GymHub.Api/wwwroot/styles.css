@@ -1,0 +1,37 @@
+:root { --bg: #0f172a; --card: #ffffff; --accent: #ef4444; --ink: #111827; --muted: #6b7280; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f1f5f9; color: var(--ink); }
+header { background: var(--bg); color: #fff; padding: 1.25rem 2rem; }
+header h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: .25rem 0 0; color: #94a3b8; font-size: .9rem; }
+main { max-width: 1000px; margin: 1.5rem auto; padding: 0 1rem 3rem; }
+section { background: var(--card); padding: 1.25rem; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 1rem; }
+h2 { margin-top: 0; }
+
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .75rem; align-items: end; }
+label { display: grid; gap: .25rem; font-size: .85rem; color: var(--muted); }
+label.check { grid-template-columns: auto 1fr; align-items: center; gap: .5rem; padding-bottom: .5rem; }
+input, button { font: inherit; padding: .5rem .6rem; border-radius: 6px; }
+input:not([type=checkbox]) { border: 1px solid #cbd5e1; background: #fff; color: var(--ink); width: 100%; }
+button { border: 0; background: var(--accent); color: #fff; cursor: pointer; }
+button:hover { filter: brightness(.92); }
+button.secondary { background: #64748b; }
+button.danger { background: #b91c1c; }
+
+#message { min-height: 1.4rem; color: #b45309; margin: 0 0 .75rem; }
+#message.ok { color: #15803d; }
+#search { width: 100%; margin-bottom: .75rem; border: 1px solid #cbd5e1; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+th { font-size: .8rem; text-transform: uppercase; color: var(--muted); }
+td.actions { display: flex; gap: .35rem; justify-content: flex-end; }
+td.actions button { padding: .3rem .6rem; font-size: .85rem; }
+#empty { color: var(--muted); text-align: center; padding: 1rem; }
+
+header.barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.sesion { display: flex; align-items: center; gap: .75rem; color: #cbd5e1; }
+.pagina-login { display: grid; place-items: center; min-height: 100vh; }
+.login-caja { background: var(--card); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.12); width: min(380px, 92vw); margin: 0; }
+.login-caja h1, .login-caja h2 { margin: 0 0 .5rem; text-align: center; }
+.login-caja form { grid-template-columns: 1fr; }
